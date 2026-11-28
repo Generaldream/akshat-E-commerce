@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Zay Shop eCommerce HTML CSS Template</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+
+    <!-- Load fonts style after rendering the layout styles -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between">
+                <div>
+                    <i class="fa fa-envelope mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none"
+                        href="mailto:info@company.com">info@company.com</a>
+                    <i class="fa fa-phone mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel:010-020-0340">+91 9258886982</a>
+                </div>
+                <div>
+                    <a class="text-light" href="https://fb.com/templatemo" target="_blank" rel="sponsored"><i
+                            class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://www.instagram.com/" target="_blank"><i
+                            class="fab fa-instagram fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://twitter.com/" target="_blank"><i
+                            class="fab fa-twitter fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://www.linkedin.com/" target="_blank"><i
+                            class="fab fa-linkedin fa-sm fa-fw"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Close Top Nav -->
+
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <a class="navbar-brand text-success logo h1 align-self-center" href="index.html">
+                Zay
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between"
+                id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar align-self-center d-flex">
+                    <div class="d-lg-none flex-sm-fill mt-3 mb-4 col-7 col-sm-auto pr-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="inputMobileSearch" placeholder="Search ...">
+                            <div class="input-group-text">
+                                <i class="fa fa-fw fa-search"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-search-wrapper d-none d-lg-inline-block me-3">
+                        <form id="searchForm" onsubmit="return false;">
+                            <div class="input-group input-group-sm">
+                                <input type="text"
+                                       class="form-control"
+                                       id="inputModalSearch"
+                                       placeholder="Search products..."
+                                       autocomplete="off">
+                                <button type="button" class="input-group-text bg-success text-light" id="searchSubmitBtn" aria-label="Search">
+                                    <i class="fa fa-fw fa-search"></i>
+                                </button>
+                            </div>
+                            <div id="searchResults" class="search-results"></div>
+                        </form>
+                    </div>
+                    <a class="nav-icon position-relative text-decoration-none" href="#">
+                        <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
+                        <span
+                            class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">7</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Close Header -->
+
+    <div class="container py-5">
+        <div class="row mb-4">
+            <div class="col-12">
+                <h1 class="h2">Checkout</h1>
+                <p class="text-muted">Complete your shipping and payment details to place your order.</p>
+            </div>
+        </div>
+
+        <div id="checkoutAlert" class="alert alert-success d-none" role="alert">
+            Thank you! Your order has been placed successfully. <a href="shop.html" class="alert-link">Continue shopping</a>.
+        </div>
+
+        <div class="row g-4" id="checkoutContent">
+            <div class="col-lg-7">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <h4 class="mb-3">Billing &amp; Shipping Details</h4>
+                        <form id="checkoutForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" required placeholder="Akshat">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required placeholder="akshat@example.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Street Address</label>
+                                    <input type="text" class="form-control" required placeholder="MG Road, Sector 14">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">City</label>
+                                    <input type="text" class="form-control" required placeholder="New Delhi">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Postal Code</label>
+                                    <input type="text" class="form-control" required placeholder="248001">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Payment Method</label>
+                                    <select class="form-select" required>
+                                        <option value="card">Credit / Debit Card</option>
+                                        <option value="cod">Cash on Delivery</option>
+                                        <option value="upi">UPI / Digital Wallet</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-success btn-lg w-100 mt-4">Place Order</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <h4 class="mb-3">Order Summary</h4>
+                        <div id="checkoutItems"></div>
+                        <hr>
+                        <div class="d-flex justify-content-between fw-bold fs-5">
+                            <span>Total</span>
+                            <span id="checkoutTotal">.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Start Footer -->
+    <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-success border-bottom pb-3 border-light logo">E-commerce</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            dehradun, uttarakhand, india
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none" href="tel:010-020-0340">+91 9258886982</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none" href="akshatkuksal5@gmail.com">info@company.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Products</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="shop.html?filter=luxury">Luxury</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=sport">Sport Wear</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=men">Men's Shoes</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=women">Women's Shoes</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=sweater">Popular Dress</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=bag">Gym Accessories</a></li>
+                        <li><a class="text-decoration-none" href="shop.html?filter=sport">Sport Shoes</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Info</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="index.html">Home</a></li>
+                        <li><a class="text-decoration-none" href="index.html">About Us</a></li>
+                        <li><a class="text-decoration-none" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-light">
+                            Copyright &copy; 2026 Company Name | Designed by <a rel="sponsored"
+                                href="https://templatemo.com" target="_blank">Akshat</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script>
+        (function () {
+            const CART_KEY = "zay_cart";
+            const itemsEl = document.getElementById("checkoutItems");
+            const totalEl = document.getElementById("checkoutTotal");
+            const form = document.getElementById("checkoutForm");
+            const alertBox = document.getElementById("checkoutAlert");
+            const contentBox = document.getElementById("checkoutContent");
+
+            function loadSummary() {
+                let cart = [];
+                try { cart = JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch {}
+
+                if (cart.length === 0) {
+                    itemsEl.innerHTML = '<p class="text-muted">Your cart is empty. <a href="shop.html">Browse products</a></p>';
+                    totalEl.textContent = ".00";
+                    return;
+                }
+
+                let total = 0;
+                itemsEl.innerHTML = cart.map(item => {
+                    const sub = (Number(item.price) || 0) * (item.qty || 1);
+                    total += sub;
+                    return '<div class="d-flex justify-content-between align-items-center mb-2">' +
+                        '<div class="text-truncate me-2">' + item.title + ' <span class="text-muted">x' + item.qty + '</span></div>' +
+                        '<span>$' + sub.toFixed(2) + '</span>' +
+                        '</div>';
+                }).join("");
+                totalEl.textContent = "$" + total.toFixed(2);
+            }
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                localStorage.setItem(CART_KEY, JSON.stringify([]));
+                alertBox.classList.remove("d-none");
+                contentBox.classList.add("d-none");
+                const cartIcon = document.querySelector(".fa-cart-arrow-down");
+                if (cartIcon && cartIcon.nextElementSibling) {
+                    cartIcon.nextElementSibling.textContent = "0";
+                }
+            });
+
+            loadSummary();
+        })();
+    </script>
+</body>
+</html>
