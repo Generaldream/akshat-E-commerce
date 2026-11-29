@@ -407,8 +407,14 @@
                     document.querySelector(`#banner-title-${i}`).innerText = item.title;
                     document.querySelector(`#banner-description-${i}`).innerText = item.description;
                 }
+                const categoryPools = [
+                    products.filter(p => ["mens-watches", "womens-watches"].includes(p.category)),
+                    products.filter(p => ["mens-shoes", "womens-shoes"].includes(p.category)),
+                    products.filter(p => ["sunglasses", "womens-bags", "womens-jewellery"].includes(p.category))
+                ];
                 for (let i = 1; i <= 3; i++) {
-                    const item = products[Math.floor(Math.random() * products.length)];
+                    const pool = categoryPools[i - 1].length ? categoryPools[i - 1] : products;
+                    const item = pool[Math.floor(Math.random() * pool.length)];
                     document.querySelector(`#category-image-${i}`).src = item.thumbnail || (item.images && item.images[0]) || "";
                 }
                 for (let i = 1; i <= 3; i++) {
